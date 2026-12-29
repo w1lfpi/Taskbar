@@ -1,0 +1,13 @@
+/build/
+/build-*/
+/out/
+/dist/
+/.vs/
+/art/preview.png
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.user
+*.log
